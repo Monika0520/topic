@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Interactive Web Project</title>
+        <link rel="stylesheet" href="./topicc.css">
+    </head>
+    <body>
+         <h1 style="text-align: center;">Interactive Web Project</h1><hr>
+         <ul class="list" type="none">
+            <li><a href="#">Home</a></li>
+              <li><a href="#">Dynamic</a></li>
+                <li><a href="#">Timer</a></li>
+                  <li><a href="#">Contact Form</a></li>
+         </ul>
+<hr>
+          <h2>About This Project</h2> <hr>
+       <figure class="fig" style="margin-right: 190px;">
+        <img src="./lcc.jpeg" alt=""> <figcaption class="figcap">Toggle Map</figcaption>
+       </figure>
+
+
+       <p>
+        This is a sample interactive web page built using HTML and JavaScript. <br>
+        It features dynamic content manipulation,<br>
+        form validation, and local storage.
+       </p>
+
+       <h3>Features Demonstrated</h3>
+       <ul>
+        <li>DOM manipulation</li>
+        <li>Form Validation</li>
+        <li>Event-handling</li>
+        <li>Dynamic content-updates</li>
+        <li>Local storage</li>
+       </ul>
+        
+       <div class="timer">
+          <h2 style="margin-top:4px ;">Auto-Updating Timer</h2> <hr>
+         This counter auto-updates every second:
+            <div>
+                   <h3 style="text-align: center;">Time elapsed: 00:00:08</h3>
+                <div style="display: flex;justify-content: center;gap: 10px;">
+                   <button>Pause Timer</button>
+                    <button>Reset Timer</button>
+                </div>
+            </div>
+       </div>
+
+       <h2>Interactive To-DO List</h2> <hr style="width:950px;">
+       <input style="width: 400px;margin-right: 5px; padding: 2px; color: gray;" type="text" value=" New Task...."><button style="width: 70px;">Add</button>
+     <ul class="list1"><li><span> Learn HTML</span><button class="but" style="margin-left: 285px;">Remove</button></li>
+        <li><span>Practice JavaScript</span><button  class="but" style="margin-left: 250px;">Remove</button></li>
+        <li><span> Store data in localStorage</span> <button  class="but">Remove</button> </li>
+     </ul> 
+     <p id="para"> Tasks are saved in your browser's local Storage</p> 
+     <button  id="button">Clear All Tasks</button>
+       
+
+     <form style="width: 500px;margin-top:-80px;">
+          <h2>Contact Form</h2><hr>
+          <p>Send me a Message</p>
+          <label for="name">
+            Name: <input type="text" name="name" id="name">
+
+          </label><br>
+          <small > Please enter your name</small><hr>
+          <label for="email">
+            Email: <input type="email" name="email" id="email">
+
+          </label><br>
+          <small > Please enter a valid email address</small><hr>
+         <label for="pwd">
+            Password: <input type="text" name="pwd" id="pwd">
+
+          </label><br>
+          <small> Password must be at least 6 characters long.</small><hr>
+
+          <label for="msg">Message: </label><textarea name="msg" id="msg"></textarea> <br><br>
+
+          <input class="check" type="checkbox"> Subscribe to newsletter?
+          <input class="check" type="checkbox"> yes
+          <input class="check" type="checkbox"> No <br><br>
+
+          <label for="pc">Preferred Contact:
+            <input class="check" type="checkbox"> Email
+          <input class="check" type="checkbox"> Phone
+          </label> <br> <br>
+         <button style="border: 1px solid black; padding: 3px 8px; background-color: rgb(218, 221, 221); color: black;" type="submit"> Clear Data </button> <hr>
+         <p style="color: green;"> Your information is saved in this browser!</p>
+     </form>
+      <div>
+          <h2 style="margin-top:4px ;">Auto-Updating Timer</h2> <hr>
+         This counter auto-updates every second:
+            <div style="margin-right: 1180px;">
+                   <h3 style="text-align: center;">Time elapsed: 00:00:08</h3>
+                <div style="display: flex;justify-content: center;gap: 10px;">
+                   <button>Pause Timer</button>
+                    <button>Reset Timer</button>
+                </div>
+            </div>
+       </div> <br><br>
+ 
+             <h3>Feat Hesions & Videos</h3> <hr>
+             <figure style="margin-right: 400px;">
+        <img src="./lcc.jpeg" alt=""> <figcaption >Toggle Map</figcaption>
+       </figure>
+ <hr>
+ <p style="text-align: center;">&copy; 2024 Interactive Web Project <a href="">@example.com</a> <br><br>
+            <a href=""> Privacy Policy</a> | <a href="">Terms of Services</a></p>
+    </body>
+</html>

@@ -1,0 +1,78 @@
+.list{
+                margin-left: 539px;
+            }
+            .list li{
+                display: inline;
+                margin: auto 15px;
+            }
+            .fig,.timer,form{
+                float: right;
+            }
+            .figcap{
+                border: 1px solid rgb(13, 86, 145);
+                text-align: center;
+                padding: 2px 5px;
+            
+            }
+            figcaption{
+                 border: 1px solid rgb(13, 86, 145);
+                text-align: center;
+                width: 290px;
+                padding: 4px 9px;
+            }
+            .timer{
+                width: 450px;
+                margin-right: 50px;
+            }
+            button{
+                background-color: rgb(13, 86, 145);
+                color: aliceblue;
+                padding: 3px 8px;
+                border-radius: 3px;
+            }
+            .but{
+                background-color:white;
+                color: rgb(13,86,145);
+                border: 0.5px solid grey;
+                margin-left: 203px;
+            }
+            .list1{
+                line-height:29px;
+                
+            }
+            .list1 li{
+                margin-right: 50px;
+            }
+            
+            #para{
+                border: 1px solid rgb(185, 116, 5);
+                background-color: rgba(255, 187, 0, 0.893);
+                color: black;
+                padding: 10px;
+                width: 460px;
+                font-size:15px;
+                padding-left: 10px;
+            }
+            #button{
+                color: rgb(3, 3, 55);
+                padding: 5px 25px;
+                font-size: medium;
+                margin-left: 140px;
+                background-color: rgb(244, 241, 238);
+                border: 1px solid rgb(55, 55, 145);
+                width: 200px;
+                
+            }
+            input{
+                width: 420px;
+            }
+            small{
+            color: red;
+            margin-left: 45px;
+            }
+            #pwd,#msg{
+                width: 400px;
+            }
+            .check{
+                width:20px;
+            }
